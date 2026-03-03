@@ -1,0 +1,15 @@
+# Define two set variables
+E = {0, 2, 4, 6, 8}
+N = {1, 2, 3, 4, 5}
+
+# Set Union
+print("Union of E and N is", E | N)
+
+# Set Intersection
+print("Intersection of E and N is", E & N)
+
+# Set Difference (Elements in E but not in N)
+print("Difference of E and N is", E - N)
+
+# Set Symmetric Difference (Elements in either E or N, but not both)
+print("Symmetric difference of E and N is", E ^ N)
